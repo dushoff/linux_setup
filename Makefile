@@ -431,6 +431,7 @@ roswell: RTMB.cran tinyplot.cran heap.cran
 zhao_resting: DPQ.cran Rmpfr.cran 
 zhao: rim.rgit rentrez.cran cbinom.cran xfun.cran RcppClock.cran
 bolker: merTools.cran rbenchmark.cran optparse.cran sf.cran tmap.cran
+powertargets: owenQ.cran
 plague: tinytest.cran tinysnapshot.cran odin.cran
 odin.cran: dde.cran
 hutch: easyPubMed.rgit
